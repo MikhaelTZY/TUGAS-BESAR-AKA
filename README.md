@@ -25,6 +25,4 @@ Benchmark yang dijalankan dari halaman web mengukur waktu di browser pengguna. K
 
 Pencocokan saat ini berbasis substring, sehingga kemunculan yang saling tumpang tindih dihitung dan batas kata tidak diperiksa.
 
-## Laporan
 
-Laporan tugas besar: [Laporan_Tugas_Besar_AKA_final.docx](Laporan_Tugas_Besar_AKA_final.docx). Isi NIM anggota kedua pada laporan dan README sebelum pengumpulan.
