@@ -5,7 +5,7 @@ Proyek tugas besar Analisis Kompleksitas Algoritma. Aplikasi web sederhana ini m
 ## Anggota kelompok
 
 - Mikhael Yusak — 108072500105
-- Alan — isi NIM sebelum pengumpulan
+- Alan — 
 
 ## Menjalankan aplikasi
 
